@@ -28,6 +28,11 @@
   ],
   "license": "MIT",
   "magpie": {
+    "name": "TRAE CLI 企业版",
+    "summary": {
+      "en": "TRAE enterprise upstream (enterprise.trae.cn) through locally signed-in TRAE CLI accounts: multi-account OAuth, live enterprise quota cards, and a monthly token limit panel.",
+      "zh": "通过本机已登录的 TRAE CLI 账号直连 TRAE 企业版上游（enterprise.trae.cn），支持多账号 OAuth 登录、企业额度实时卡片和按月 token 限额设置。"
+    },
     "panels": [
       { "slot": "provider", "file": "ui/quota.html", "title": "TRAE quota", "titles": { "zh": "TRAE 限额设置" } }
     ],
