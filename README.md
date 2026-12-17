@@ -9,7 +9,7 @@
 > - 在 Magpie 供应商面板新增「TRAE 限额设置」（`ui/quota.html`）
 > - 若干工具调用、流式传输与配额检查修复
 >
-> 安装：`magpie plugin add github:baishaking/traecli-gw-enterprise`（或 npm 包 `magpie plugin add traecli-gw-enterprise`）
+> 安装：`magpie plugin add github:baishaking/traecli-gw-enterprise`（npm 包 `traecli-gw-enterprise` 上架后也可直接 `magpie plugin add traecli-gw-enterprise`）
 >
 > ⚠️ 下文 "Sign in" 等章节为上游原文，其中“不存 token / 只调用 traecli exec / 不支持 tool calls”等描述已不完全适用于本分支。
 
