@@ -1,4 +1,4 @@
-// opencode-traecli-auth —— Magpie provider 插件
+// traecli-gw-enterprise —— Magpie provider 插件
 // 2026-12-17 改造：请求路径不再 spawn `traecli exec` 子进程，改为直连 Trae 企业上游
 // `POST /api/ide/v2/llm_raw_chat`（协议与 lib/ 下的转换/修复/流式逻辑复用本机 9920 网关
 // ~/trae-gateway 的实现）。原实现每请求冷启动一个 CLI 子进程，首字要等整个 turn 结束、
@@ -764,7 +764,7 @@ function pluginQuotaOverlay() {
   try {
     const list = JSON.parse(readFileSync(MAGPIE_PLUGINS_JSON, "utf8"))
     const plugins = Array.isArray(list?.plugins) ? list.plugins : []
-    const own = plugins.find((p) => typeof p?.spec === "string" && p.spec.includes("opencode-traecli-auth"))
+    const own = plugins.find((p) => typeof p?.spec === "string" && p.spec.includes("traecli-gw-enterprise"))
     const q = own?.options?.quota
     return q && typeof q === "object" && !Array.isArray(q) ? q : null
   } catch {

@@ -1,7 +1,7 @@
 {
-  "name": "@baishaking/opencode-traecli-auth",
-  "version": "0.2.0",
-  "description": "OpenCode/Magpie provider plugin that proxies requests through the locally signed-in TRAE CLI",
+  "name": "traecli-gw-enterprise",
+  "version": "0.2.1",
+  "description": "Magpie/OpenCode provider plugin for TRAE enterprise gateway (enterprise.trae.cn) through locally signed-in TRAE CLI accounts, with enterprise quota panel and multi-account monthly token limits",
   "type": "module",
   "main": "./index.mjs",
   "exports": "./index.mjs",
@@ -23,6 +23,7 @@
     "magpie",
     "trae",
     "traecli",
+    "trae-enterprise",
     "bytedance"
   ],
   "license": "MIT",
@@ -34,10 +35,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/baishaking/opencode-traecli-auth.git"
+    "url": "git+https://github.com/baishaking/traecli-gw-enterprise.git"
   },
-  "homepage": "https://github.com/baishaking/opencode-traecli-auth#readme",
+  "homepage": "https://github.com/baishaking/traecli-gw-enterprise#readme",
   "bugs": {
-    "url": "https://github.com/baishaking/opencode-traecli-auth/issues"
+    "url": "https://github.com/baishaking/traecli-gw-enterprise/issues"
   }
 }

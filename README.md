@@ -1,4 +1,4 @@
-# opencode-traecli-auth（个人分支）
+# traecli-gw-enterprise（个人分支）
 
 > Fork 自 [`caikuner/opencode-traecli-auth`](https://github.com/caikuner/opencode-traecli-auth)。
 > 本分支相对上游的改动：
@@ -9,7 +9,7 @@
 > - 在 Magpie 供应商面板新增「TRAE 限额设置」（`ui/quota.html`）
 > - 若干工具调用、流式传输与配额检查修复
 >
-> 安装：`magpie plugin add github:baishaking/opencode-traecli-auth`
+> 安装：`magpie plugin add github:baishaking/traecli-gw-enterprise`（或 npm 包 `magpie plugin add traecli-gw-enterprise`）
 >
 > ⚠️ 下文 "Sign in" 等章节为上游原文，其中“不存 token / 只调用 traecli exec / 不支持 tool calls”等描述已不完全适用于本分支。
 
