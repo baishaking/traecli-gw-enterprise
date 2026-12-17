@@ -111,7 +111,10 @@ function TraeCliPlugin({ client } = {}) {
             const autoLimit = await fetchAutoQuota(account, creds)
             const q = checkQuota(Date.now(), { account, autoLimit, config: cfg, manualLimit })
             const entWindows = Array.isArray(autoLimit?.windows) ? autoLimit.windows : []
-            return { windows: [...entWindows, quotaWindowFor(q, "人工限额")], signIn: "kept" }
+            // 明确设了人工限额时，路由/卡片主环位只认人工限额：企业「基础用量」可能已用超（used=100），
+            // 若留作主窗口会把整组 traecli 误判为 100% 已用并把流量排走；企业窗口降级为 aside 仍然展示。
+            const asideEnt = entWindows.map((w) => ({ ...w, aside: true }))
+            return { windows: [quotaWindowFor(q, "人工限额"), ...asideEnt], signIn: "kept" }
           }
           try {
             const windows = await fetchEnterpriseUsage(creds)
