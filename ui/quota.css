@@ -1,0 +1,15 @@
+h3 { margin: 0 0 6px; }
+.hint { margin: 0 0 10px; opacity: .75; font-size: 12px; }
+.field { margin: 8px 0; }
+.field label { display: block; margin-bottom: 2px; font-size: 12px; opacity: .85; }
+.field.row { display: flex; gap: 16px; flex-wrap: wrap; }
+.field.row > div { min-width: 140px; }
+.field.actions { display: flex; align-items: center; gap: 10px; }
+input[type="text"], input[type="number"], input[type="time"], select { width: 100%; box-sizing: border-box; }
+#accounts { width: 100%; border-collapse: collapse; margin-bottom: 6px; }
+#accounts th { text-align: left; font-size: 12px; opacity: .7; padding: 2px 4px; }
+#accounts td { padding: 2px 4px; }
+#accounts td button.del { padding: 2px 8px; }
+.status { font-size: 12px; }
+.status.ok { color: #2e7d32; }
+.status.err { color: #c62828; }

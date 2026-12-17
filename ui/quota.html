@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh">
+<meta charset="utf-8">
+<link rel="stylesheet" href="quota.css">
+<script src="_magpie/bridge.js"></script>
+<script src="quota.js" defer></script>
+<h3>TRAE 限额设置</h3>
+<p class="hint">保存后立即生效（插件每次请求时读取），无需重启 magpie。单位：亿 token（1 亿 = 100,000,000）。</p>
+<div class="field">
+  <label><input type="checkbox" id="enabled"> 启用限额（关闭后只记账、不拒绝请求）</label>
+</div>
+<div class="field">
+  <label for="limitTokens">全局人工上限（亿 token，0 = 不人工指定，用企业接口返回的总额度）</label>
+  <input id="limitTokens" type="number" min="0" step="0.01" placeholder="0">
+</div>
+<div class="field">
+  <div class="label">按账号限额（亿 token；账号标识填 uid 或登录邮箱，留空用全局/接口）</div>
+  <table id="accounts">
+    <thead><tr><th>账号标识</th><th>每月限额（亿）</th><th></th></tr></thead>
+    <tbody id="accountsBody"></tbody>
+  </table>
+  <button id="addAccount" type="button">＋ 添加账号</button>
+</div>
+<div class="field row">
+  <div>
+    <label for="resetDay">每月重置日</label>
+    <select id="resetDay"></select>
+  </div>
+  <div>
+    <label for="resetTime">重置时刻</label>
+    <input id="resetTime" type="time" step="60">
+  </div>
+  <div>
+    <label for="timezone">时区</label>
+    <input id="timezone" type="text" placeholder="Asia/Shanghai" list="tzList">
+    <datalist id="tzList">
+      <option value="Asia/Shanghai">
+      <option value="UTC">
+      <option value="America/New_York">
+    </datalist>
+  </div>
+</div>
+<div class="field actions">
+  <button id="save" type="button">保存</button>
+  <span id="status" class="status"></span>
+</div>
+</html>
